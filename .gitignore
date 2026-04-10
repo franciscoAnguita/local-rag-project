@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pkl
+faiss_index.bin
+*.egg-info/
+.DS_Store
+nltk_data/
+data/
+_private/
+.~lock*
+*.code-workspace
+nltk/
